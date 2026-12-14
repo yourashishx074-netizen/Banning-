@@ -869,7 +869,7 @@ async def run_ban(update: Update, context: ContextTypes.DEFAULT_TYPE, label: str
         f"⌯ ᴛɪᴍᴇ : <b>{elapsed:.1f}s</b>\n\n"
         f"<code>{bar(100)}</code> <b>100%</b>\n\n"
         "⌯ ᴏᴜᴛᴄᴏᴍᴇ : <i>ʀᴇᴘᴏʀᴛ sɪᴍᴜʟᴀᴛɪᴏɴ ᴄᴏᴍᴘʟᴇᴛᴇ</i> ✔\n\n"
-        "⌯ ɴᴏᴛᴇ : <i>ғᴏʀ ғᴜɴ ᴏɴʟʏ • ɴᴏ ʀᴇᴀʟ ʀᴇᴘᴏʀᴛ ᴡᴀs sᴇɴᴛ.</i>\n"
+        "⌯ ɴᴏᴛᴇ : <i>⌯ ɴᴏᴛᴇ : ᴛᴀʀɢᴇᴛ ʀᴇᴠɪᴇᴡ ᴡɪʟʟ ʙᴇ ᴄᴏᴍᴘʟᴇᴛᴇᴅ ᴡɪᴛʜɪɴ 24–48 ʜᴏᴜʀs..</i>\n"
         "╰━━━━━━━━━━━━━━━━━━╯",
         parse_mode=ParseMode.HTML,
         reply_markup=back_kb(),
